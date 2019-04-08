@@ -1,0 +1,3 @@
+Welcome to the ThirdPartyChartPortlets wiki!
+
+This wiki will include additional documentation for each type of third-party portlet that is included
