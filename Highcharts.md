@@ -31,8 +31,8 @@
 ### Tree Map
 ![Tree Map](https://github.com/psteiwer/ThirdPartyChartPortlets/blob/master/Assets/Highcharts/TreeMap.PNG)
 
-### Scatter Plot Regression
-![Scatter Plot Regression](https://github.com/psteiwer/ThirdPartyChartPortlets/blob/master/Assets/Highcharts/ScatterPlotRegression.PNG)
+### Scatter Plot with Regression Line
+![Scatter Plot with Regression Line](https://github.com/psteiwer/ThirdPartyChartPortlets/blob/master/Assets/Highcharts/ScatterPlotRegression.PNG)
 
 ### Scatter Plot
 ![Scatter Plot](https://github.com/psteiwer/ThirdPartyChartPortlets/blob/master/Assets/Highcharts/ScatterPlot.PNG)
