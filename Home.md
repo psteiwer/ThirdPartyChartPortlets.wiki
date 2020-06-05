@@ -4,3 +4,6 @@ This wiki will include additional documentation for each type of third-party por
 
 # Included Portlets
 * [Highcharts](https://github.com/psteiwer/ThirdPartyChartPortlets/wiki/Highcharts)
+
+# Implementing New Chart Types
+* [Highcharts](https://github.com/psteiwer/ThirdPartyChartPortlets/wiki/ImplementingNewHighcharts)
