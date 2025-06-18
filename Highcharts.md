@@ -12,6 +12,7 @@
 * [Scatter Plot with Regression Line](https://github.com/psteiwer/ThirdPartyChartPortlets/wiki/Highcharts#scatter-plot-with-regression-line)
 * [Scatter Plot](https://github.com/psteiwer/ThirdPartyChartPortlets/wiki/Highcharts#scatter-plot)
 * [Column Range](https://github.com/psteiwer/ThirdPartyChartPortlets/wiki/Highcharts#column-range)
+* [Pie Chart](https://github.com/psteiwer/ThirdPartyChartPortlets/wiki/Highcharts#pie-chart)
 
 ### All Charts
 ![All Highcharts](https://github.com/psteiwer/ThirdPartyChartPortlets/blob/master/Assets/Highcharts/AllHighcharts.PNG)
@@ -39,3 +40,6 @@
 
 ### Column Range
 ![Column Range](https://github.com/psteiwer/ThirdPartyChartPortlets/blob/master/Assets/Highcharts/ColumnRange.PNG)
+
+### Tree Map
+![Pie Chart](https://github.com/psteiwer/ThirdPartyChartPortlets/blob/master/Assets/Highcharts/PieChart.png)
