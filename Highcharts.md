@@ -41,5 +41,5 @@
 ### Column Range
 ![Column Range](https://github.com/psteiwer/ThirdPartyChartPortlets/blob/master/Assets/Highcharts/ColumnRange.PNG)
 
-### Tree Map
+### Pie Chart
 ![Pie Chart](https://github.com/psteiwer/ThirdPartyChartPortlets/blob/master/Assets/Highcharts/PieChart.png)
